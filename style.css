@@ -1,0 +1,13 @@
+body {
+    background-color: rgb(206, 178, 211);
+    background:linear-gradient(90 deg, rgb(213, 182, 214) 0%, rgb(1, 6, 7) 100%);
+    color: white;
+    font-family: 'segoe ui', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img {
+     width: 200px;
+    border-radius: 100%;
+    border: 5px solid rgb(0, 0, 0);
+    border: 50%;
+}
